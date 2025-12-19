@@ -226,7 +226,7 @@ All specifications, samples, and paths are explicitly defined in code.
 
 
 
-### 7.2 Identification and Sample Auditing
+#### 7.2 Identification and Sample Auditing
 
 This replication adds:
 - explicit checks for empty or degenerate samples
@@ -236,14 +236,14 @@ This replication adds:
 This makes identifying variation transparent and auditable.
 
 
-### 7.3 Transparent Heterogeneous Treatment Effects
+#### 7.3 Transparent Heterogeneous Treatment Effects
 
 HTE are implemented using:
 - explicit subgroup indicators
 - one .sters file per HTE specification
 - direct mapping from estimation objects to figures
 
-### 7.4 Direct Mapping from Code to Paper Figures
+#### 7.4 Direct Mapping from Code to Paper Figures
 
 Each major figure corresponds to a specific .do block.
 
