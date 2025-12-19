@@ -1,0 +1,38 @@
+%%% Table created in Stata by command iebaltab
+%%% (https://github.com/worldbank/ietoolkit)
+%%% (https://dimewiki.worldbank.org/iebaltab)
+%%% The command was specified exactly like this: 
+%%% iebaltab age female male college white black hhld_inc_under50 ageunder30 fb_min_wins_b news_source_6_b fb_activepassive, grpvar(T) order(1 0) stats(desc(sd) pair(p)) vce(robust) grplabels(1 Treatment @ 0 Control) savetex("analysis/output/tables/Balance_fullsample.tex") replace rowvarlabel format(%8.2fc)
+
+\begin{tabular}{@{\extracolsep{5pt}}lcccccc}
+\\[-1.8ex]\hline \hline \\[-1.8ex]
+ & \multicolumn{2}{c}{(1)}  & \multicolumn{2}{c}{(2)}  & \multicolumn{2}{c}{(1)-(2)} \\
+ & \multicolumn{2}{c}{Treatment}  & \multicolumn{2}{c}{Control}  & \multicolumn{2}{c}{Pairwise t-test}  \\
+Variable & N & Mean/(SD) & N & Mean/(SD) & N & P-value \\ \hline \\[-1.8ex] 
+Age   & 580    & 33.04    & 1081    & 32.34    & 1661    & 0.27   \\
+ &   & (12.54)  &   & (11.71)  &   &  \\ [1ex]
+Female   & 580    & 0.56    & 1081    & 0.57    & 1661    & 0.77   \\
+ &   & (0.50)  &   & (0.50)  &   &  \\ [1ex]
+Male   & 580    & 0.44    & 1081    & 0.42    & 1661    & 0.60   \\
+ &   & (0.50)  &   & (0.49)  &   &  \\ [1ex]
+College degree   & 580    & 0.52    & 1081    & 0.50    & 1661    & 0.61   \\
+ &   & (0.50)  &   & (0.50)  &   &  \\ [1ex]
+White   & 580    & 0.68    & 1081    & 0.68    & 1661    & 0.77   \\
+ &   & (0.47)  &   & (0.46)  &   &  \\ [1ex]
+Black   & 580    & 0.06    & 1081    & 0.07    & 1661    & 0.25   \\
+ &   & (0.23)  &   & (0.26)  &   &  \\ [1ex]
+Income under \$50,000   & 580    & 0.41    & 1081    & 0.39    & 1661    & 0.47   \\
+ &   & (0.49)  &   & (0.49)  &   &  \\ [1ex]
+Age under 30   & 580    & 0.52    & 1081    & 0.53    & 1661    & 0.62   \\
+ &   & (0.50)  &   & (0.50)  &   &  \\ [1ex]
+Facebook minutes, windsorized: baseline   & 580    & 75.20    & 1081    & 74.15    & 1661    & 0.57   \\
+ &   & (35.58)  &   & (35.49)  &   &  \\ [1ex]
+Facebook news: baseline   & 580    & 3.47    & 1081    & 3.43    & 1661    & 0.45   \\
+ &   & (1.12)  &   & (1.06)  &   &  \\ [1ex]
+Active browsing Facebook user (scale)   & 580    & 0.14    & 1081    & 0.16    & 1661    & 0.73   \\
+ &   & (0.98)  &   & (0.97)  &   &  \\ [1ex]
+\hline \hline \\[-1.8ex]
+%%% This is the note. If it does not have the correct margins, use texnotewidth() option or change the number before '\textwidth' in line below to fit it to table size.
+\multicolumn{6}{@{} p{\textwidth}}{If the table includes missing values (.n, .o, .v etc.) see the Missing values section in the help file for the Stata command iebaltab for definitions of these values. Significance: ***=.01, **=.05, *=.1. Errors are robust. Full user input as written by user: [iebaltab age female male college white black hhld\_inc\_under50 ageunder30 fb\_min\_wins\_b news\_source\_6\_b fb\_activepassive, grpvar(T) order(1 0) stats(desc(sd) pair(p)) vce(robust) grplabels(1 Treatment @ 0 Control) savetex("analysis/output/tables/Balance\_fullsample.tex") replace rowvarlabel format(\%8.2fc)] }
+
+\end{tabular}
